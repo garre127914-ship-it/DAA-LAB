@@ -75,3 +75,18 @@ This program implements Kruskal’s Algorithm to find the Minimum Spanning Tree 
 
 Conclusion:
 The program successfully finds the Minimum Spanning Tree using Kruskal’s greedy approach. It connects all vertices with the minimum possible total edge cost while avoiding cycles. For the given graph, the MST has a total cost of 6.
+
+PRACTICAL 11
+
+Summary:
+This program implements the Floyd–Warshall algorithm to find the shortest distances between all pairs of vertices in a graph. It updates the distance matrix by checking whether a shorter path exists through an intermediate vertex.
+
+Conclusion:
+The program successfully calculates the shortest paths between all pairs of vertices using the Floyd–Warshall algorithm. It efficiently updates the distance matrix and displays -1 for vertices that are unreachable.
+
+PRACTICAL 12
+Summary:
+This program implements the Travelling Salesman Problem (TSP) using Dynamic Programming with Bitmasking to find the minimum cost of visiting all cities exactly once. It uses a DP table to store minimum costs and determines the optimal tour by returning to the starting city.
+
+Conclusion:
+The program successfully finds the minimum tour cost using Dynamic Programming. This method reduces repeated calculations and efficiently solves the TSP for a small number of cities.
